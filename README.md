@@ -1,0 +1,13 @@
+# Analog / Mixed-Signal Design Starter
+
+A starting point for capturing requirements and planning an analog or mixed-signal circuit design.
+
+## Current contents
+
+- `outputs/ams-design-brief.md` — intake brief for the circuit, performance targets, process, verification, implementation, and test constraints.
+
+## Getting started
+
+Fill in the design brief, beginning with the target block and its use case. Once requirements are available, the architecture, circuit plan, verification matrix, layout constraints, and silicon test strategy can be developed.
+
+No process-specific schematic or simulation files are included yet because no target circuit, foundry PDK, or performance requirements have been selected.
