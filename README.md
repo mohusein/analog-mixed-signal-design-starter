@@ -4,7 +4,7 @@ A starting point for capturing requirements and planning an analog or mixed-sign
 
 ## Current contents
 
-- `outputs/ams-design-brief.md` — intake brief for the circuit, performance targets, process, verification, implementation, and test constraints.
+- `docs/ams-design-brief.md` — intake brief for the circuit, performance targets, process, verification, implementation, and test constraints.
 
 ## Getting started
 
