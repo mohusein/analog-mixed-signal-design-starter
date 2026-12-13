@@ -4,7 +4,7 @@ A starting point for capturing requirements and planning an analog or mixed-sign
 
 ## Current contents
 
-- `docs/ams-design-brief.md` — intake brief for the circuit, performance targets, process, verification, implementation, and test constraints.\n- `design/opamp/00-target-and-architecture.md` — provisional op amp learning target, first-pass architecture, and hand checks.\n- `design/opamp/01-first-pass-sizing.md` — hand calculations for initial gm/current targets and the next verification steps.\n- `simulations/` — a standard-library Python behavioral follower model, plot, and results with explicit limitations.
+- `docs/ams-design-brief.md` — intake brief for the circuit, performance targets, process, verification, implementation, and test constraints.\n- `design/opamp/00-target-and-architecture.md` — provisional op amp learning target, first-pass architecture, and hand checks.\n- `design/opamp/01-first-pass-sizing.md` — hand calculations for initial gm/current targets and the next verification steps.\n- `simulations/` — a standard-library Python behavioral follower model, plot, and results with explicit limitations.\n- `simulations/opamp_closed_loop_analysis.py` and `simulations/opamp-loaded-loop-analysis.md` — loaded AC/phase analysis, transient checks, and reproducible sensitivity study.
 
 ## Getting started
 
