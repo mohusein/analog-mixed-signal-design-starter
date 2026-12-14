@@ -1,13 +1,15 @@
 # Analog / Mixed-Signal Design Starter
 
-A starting point for capturing requirements and planning an analog or mixed-signal circuit design.
+A learning and portfolio project that moves from an analog block target to behavioral verification and an ATE-oriented test plan.
 
 ## Current contents
 
-- `docs/ams-design-brief.md` — intake brief for the circuit, performance targets, process, verification, implementation, and test constraints.\n- `design/opamp/00-target-and-architecture.md` — provisional op amp learning target, first-pass architecture, and hand checks.\n- `design/opamp/01-first-pass-sizing.md` — hand calculations for initial gm/current targets and the next verification steps.\n- `simulations/` — a standard-library Python behavioral follower model, plot, and results with explicit limitations.\n- `simulations/opamp_closed_loop_analysis.py` and `simulations/opamp-loaded-loop-analysis.md` — loaded AC/phase analysis, transient checks, and reproducible sensitivity study.\n- `.github/workflows/behavioral-analysis.yml` — regenerates simulation outputs on branch updates and stores them as a 30-day workflow artifact.
+- `docs/ams-design-brief.md` — intake brief for requirements and process information.
+- `design/opamp/` — provisional op amp target, architecture, and first-pass sizing notes.
+- `simulations/` — standard-library Python follower models, analysis, plots, and reproducible data.
+- `test/ate/` — test strategy, spec-to-test matrix, synthetic demonstration data, and an uncertainty-based guardband calculator.
+- `.github/workflows/behavioral-analysis.yml` — regenerates simulation and demo guardband outputs on relevant branch updates.
 
-## Getting started
+## Maturity
 
-Fill in the design brief, beginning with the target block and its use case. Once requirements are available, the architecture, circuit plan, verification matrix, layout constraints, and silicon test strategy can be developed.
-
-No process-specific schematic or simulation files are included yet because no target circuit, foundry PDK, or performance requirements have been selected.
+The circuit results are behavioral illustrations, not transistor-level SPICE, foundry PVT, mismatch, or silicon characterization. The ATE limits and sample measurements are synthetic and provisional. Use a selected PDK, actual product specifications, calibrated tester data, and cross-functional review before treating any value as a design or production limit.
