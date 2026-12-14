@@ -1,0 +1,7 @@
+parameter,units,lower_spec,upper_spec,expanded_uncertainty,candidate_lower_test_limit,candidate_upper_test_limit,guardband_feasible,sample_count,sample_mean,sample_stdev,sample_min,sample_max,cpk_to_engineering_spec,demo_pass,demo_fail,demo_pass_fraction
+input_offset,mV,-2.0,2.0,0.1,-1.9,1.9,True,12,0.03833333333333334,0.3406099697823766,-0.55,0.6,1.919758512373179,12,0,1.0
+closed_loop_gain_error,percent,-1.0,1.0,0.05,-0.95,0.95,True,12,0.009166666666666665,0.17717266017970018,-0.26,0.32,1.8641576947751886,12,0,1.0
+unity_gain_bandwidth,MHz,10.0,,0.2,10.2,,True,12,10.05,0.28123105996832765,9.6,10.5,0.05926325018489746,5,7,0.4166666666666667
+positive_slew_rate,V_per_us,5.0,,0.2,5.2,,True,12,5.575,0.32787192621510003,5.1,6.1,0.5845778529416513,11,1,0.9166666666666666
+negative_slew_rate,V_per_us,5.0,,0.2,5.2,,True,12,5.4750000000000005,0.2527125567985025,5.1,5.9,0.6265352831659203,11,1,0.9166666666666666
+supply_current,uA,,200.0,2.0,,198.0,True,12,73.0,3.1622776601683795,68.0,78.0,13.386975428046139,12,0,1.0

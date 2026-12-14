@@ -1,0 +1,7 @@
+parameter,lower_spec,upper_spec,expanded_uncertainty,units
+input_offset,-2,2,0.1,mV
+closed_loop_gain_error,-1,1,0.05,percent
+unity_gain_bandwidth,10,,0.2,MHz
+positive_slew_rate,5,,0.2,V_per_us
+negative_slew_rate,5,,0.2,V_per_us
+supply_current,,200,2,uA

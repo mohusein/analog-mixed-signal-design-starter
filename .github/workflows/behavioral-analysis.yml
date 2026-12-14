@@ -1,0 +1,55 @@
+name: Behavioral AMS analysis
+
+on:
+  push:
+    branches:
+      - opamp-starter
+    paths:
+      - "simulations/**"
+      - "test/ate/**"
+      - ".github/workflows/behavioral-analysis.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: behavioral-ams-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Run step response model
+        run: python simulations/opamp_behavioral_sim.py
+
+      - name: Run loaded loop and sensitivity analysis
+        run: python simulations/opamp_closed_loop_analysis.py
+
+      - name: Calculate synthetic ATE guardband example
+        run: >-
+          python test/ate/calculate_guardbands.py
+          --spec test/ate/spec_limits.csv
+          --data test/ate/production_measurements_demo.csv
+          --out outputs/ate-demo-guardband-summary.csv
+          --report outputs/ate-demo-guardband-report.md
+
+      - name: Save generated plots and data
+        uses: actions/upload-artifact@v7
+        with:
+          name: opamp-behavioral-analysis
+          path: |
+            outputs/*.csv
+            outputs/*.svg
+            outputs/*.md
+          if-no-files-found: error
+          retention-days: 30
