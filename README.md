@@ -7,8 +7,8 @@ A learning and portfolio project that moves from an analog block target to behav
 - `docs/ams-design-brief.md` — intake brief for requirements and process information.
 - `design/opamp/` — provisional op amp target, architecture, and first-pass sizing notes.
 - `simulations/` — standard-library Python follower models, analysis, plots, and reproducible data.
-- `test/ate/` — test strategy, spec-to-test matrix, synthetic demonstration data, and an uncertainty-based guardband calculator.
-- `.github/workflows/behavioral-analysis.yml` — regenerates simulation and demo guardband outputs on relevant branch updates.
+- `test/ate/` — production-test strategy, spec-to-test matrix, uncertainty-based guardband calculator, and synthetic bench-to-ATE correlation/repeatability analysis.
+- `.github/workflows/behavioral-analysis.yml` — regenerates simulation, guardband, and correlation outputs on relevant branch updates.
 
 ## Maturity
 

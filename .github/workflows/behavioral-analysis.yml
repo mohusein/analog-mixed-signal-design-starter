@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - opamp-starter
+      - ate-correlation
     paths:
       - "simulations/**"
       - "test/ate/**"
@@ -43,10 +44,17 @@ jobs:
           --out outputs/ate-demo-guardband-summary.csv
           --report outputs/ate-demo-guardband-report.md
 
+      - name: Analyze synthetic tester-to-bench correlation
+        run: >-
+          python test/ate/analyze_correlation.py
+          --data test/ate/paired_measurements_demo.csv
+          --out outputs/ate-correlation-summary.csv
+          --report outputs/ate-correlation-report.md
+
       - name: Save generated plots and data
         uses: actions/upload-artifact@v7
         with:
-          name: opamp-behavioral-analysis
+          name: analog-ate-analysis
           path: |
             outputs/*.csv
             outputs/*.svg
